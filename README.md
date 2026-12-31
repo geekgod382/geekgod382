@@ -74,3 +74,6 @@ gatm is a small git automation tool I built to ease my workflow. This single com
 <p align="center">
   Thanks for stopping by! Feel free to open an issue, drop a message, or suggest ideas on any of my repos 👇
 </p>
+
+
+[![Manan Sharma profile views](https://u8views.com/api/v1/github/profiles/181568300/views/day-week-month-total-count.svg)](https://u8views.com/github/geekgod382)
